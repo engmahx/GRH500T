@@ -1,0 +1,5 @@
+{
+    "idf.currentSetup": "c:\\Espressif_5.5.1\\frameworks\\esp-idf-v5.5.1",
+    "idf.flashType": "UART",
+    "idf.portWin": "COM5"
+}
