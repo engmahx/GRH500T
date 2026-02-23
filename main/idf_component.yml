@@ -1,3 +1,2 @@
 dependencies:
-  lvgl/lvgl: 9.2.2
-  waveshare/esp_lcd_jd9365_10_1: '*'
+  waveshare/esp32_p4_nano: '*'
